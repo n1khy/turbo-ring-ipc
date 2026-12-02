@@ -4,7 +4,7 @@
 
 > **Ultra-Low-Latency, Lock-Free Ring Buffer & Zero-Copy SharedArrayBuffer IPC for Node.js, Web Workers, and AudioWorklets.**
 
-[![CI](https://github.com/nff747/turbo-ring-ipc/actions/workflows/ci.yml/badge.svg)](https://github.com/nff747/turbo-ring-ipc)
+[![CI](https://github.com/n1khy/turbo-ring-ipc/actions/workflows/ci.yml/badge.svg)](https://github.com/n1khy/turbo-ring-ipc)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-blue)](https://www.typescriptlang.org/)
 [![Vitest](https://img.shields.io/badge/Tested%20with-Vitest-yellow)](https://vitest.dev/)
@@ -149,7 +149,7 @@ All algorithms are rigorously tested for:
 
 ## 📄 License
 
-Apache 2.0 © [nff747](https://github.com/nff747)
+Apache 2.0 © [n1khy](https://github.com/n1khy)
 
 
 ## 📊 Concurrency Benchmarks vs `postMessage`
@@ -171,10 +171,10 @@ Cross-Origin-Embedder-Policy: require-corp
 
 ### Reproduction
 ```bash
-git clone https://github.com/nff747/turbo-ring-ipc.git && cd turbo-ring-ipc
+git clone https://github.com/n1khy/turbo-ring-ipc.git && cd turbo-ring-ipc
 npm install && npm run bench
 ```
 
 ---
 
-*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by nff747.*
+*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by n1khy.*
