@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+declare const process: { argv: string[] };
 import { runSpscBenchmark } from '../bench/spsc-bench.js';
 import { runMpmcBenchmark } from '../bench/mpmc-bench.js';
 import { runSlabBenchmark } from '../bench/slab-bench.js';

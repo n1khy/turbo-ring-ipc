@@ -4,11 +4,14 @@
   "description": "Zero-copy, lock-free Inter-Process Communication (IPC) ring buffer for Node.js worker threads and Web Workers over SharedArrayBuffer.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "bin": {
+    "turbo-ring-ipc": "./dist/bin/cli.js"
+  },
   "type": "module",
   "scripts": {
     "build": "tsc",
     "test": "vitest run",
-    "bench": "node --expose-gc dist/bench/index.js"
+    "bench": "node --expose-gc dist/bin/cli.js bench"
   },
   "keywords": [
     "sharedarraybuffer",
